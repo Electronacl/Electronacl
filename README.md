@@ -10,7 +10,7 @@ I will never:
 - Make my apps a subscription*
 - Add tracking services
 - Sell user data
-- En\*\*\*\*ify my apps
+- Make my apps worse over time
 
 I will try:
 - To keep my free apps open source
